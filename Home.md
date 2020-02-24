@@ -9,5 +9,5 @@ So there is opportunity to make it very easy for people to bring the two togethe
 ## How do security vendors benefit?
 Exposure of their services to new markets via easy to use integrations they probably would not have bothered with. 
 
-## How do users benefit 
+## How do users in niche communities benefit?
 They get access to industry's best threat analysis services packaged ready for there niche use case and are able to pick and choose between providers. 
