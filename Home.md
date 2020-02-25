@@ -21,10 +21,17 @@ Once installed they are are able to quickly pick and choose between providers an
 Common billing between services
 Common dashboard across services and integrations
 
+# Typical User Stories
+
+## Platform Developer 
+Joe has a startup creating a new platform that shares user content, it needs some malware scanning capability users of his platform can install. He does not have time to look at all the options so creates an integration with TAB for now where his uses can choose what services they use. 
+
 
 # Monetisation 
 
-Metered billing pay as you go model 
-Itemized to individual service usage 
-Offer a selection of services for each integration including some level of free tier low brow all the way to premium services. 
+* Metered billing pay as you go model 
+* Itemized to individual service usage 
+* Offer a selection of services for each integration (price vs. privacy, efficacy and reporting)
+* Fail open - Degrade back to free tier or minimum when credits used up
+* Some level of communal hourly free tier for light usage 
 
