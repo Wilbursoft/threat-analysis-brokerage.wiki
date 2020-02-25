@@ -12,7 +12,7 @@ To provide open sourced plugins for niche platforms giving them access to a choi
 ## Security As A Service
 Cyber Security outfits increasingly exposing their offerings as metered services. These cloud services typically provide the back bone of the vendors main product offerings, show case they tech to the security community and  also provide ways for security vendors to sell into OEM and niche markets more easily. 
 
-## The Long Tail of Niche Platforms.
+## The Long Tail of Niche Platforms
 Mean while the technology world is increasingly diverse with more and more niche systems, platforms and communities gain momentum. The industry swings from a few platforms for many to many for the few. Each of those is a potential for some kind of security offering if not least for peace of mind. There is a growing long tail such niche platforms. Mainstream vendors cannot keep up with this diversity and don't tailor services to them.
 
 ## The Rise of The Plugin Eco Systems
