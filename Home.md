@@ -37,7 +37,7 @@ Examples of niche platforms that would be candidates for an integration.
 Joe has a startup creating a new platform that shares user content, it needs some malware scanning capability users of his platform can install. He does not have time to look at all the options so creates an integration with TAB for now where his uses can choose what services they use. 
 
 ## Forum Owner 
-Sally runs an online basket weaving forum and she wants to protect her forum from malicious content. 
+Sally runs an underwater basket weaving company and runs a Slack forum for user to discuss her products and uses Basecamp for her internal team project manager and uses WordPress for her web site. 
 
 # Monetisation 
 
