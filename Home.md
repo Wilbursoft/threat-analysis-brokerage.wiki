@@ -21,11 +21,21 @@ Once installed they are are able to quickly pick and choose between providers an
 Common billing between services
 Common dashboard across services and integrations
 
+# Niche Integrations 
+
+* Forums such as Slack, Teams, 
+* Web Site Frameworks: WordPress, Django, Joomla,  
+* Browser Plugins: Chrome, FireFox
+* Desktop: AMSI, Chromebook
+* Open: ISS Server, Apache Server, Milter, 
+
 # Typical User Stories
 
 ## Platform Developer 
 Joe has a startup creating a new platform that shares user content, it needs some malware scanning capability users of his platform can install. He does not have time to look at all the options so creates an integration with TAB for now where his uses can choose what services they use. 
 
+## Forum Owner 
+Sally runs an online basket weaving forum and she wants to protect her forum from malicious content. 
 
 # Monetisation 
 
