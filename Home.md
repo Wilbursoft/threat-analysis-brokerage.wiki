@@ -1,16 +1,16 @@
-Welcome to the scan-this-with-that wiki!
+Welcome to the threat-analysis-brokerage (TAB) wiki!
 
 # Vision 
-To bring the choice of the industries best threat analysis services to all corners of the tech universe. 
+To bring the choice of the industries best threat analysis services to all corners of the ever expanding technology world. 
 OR
 To provide niche tech communities and their platforms easy access to a no contract menu of tier I threat analysis services through open source plugins custom built for their platforms. 
 
 # Rationale
-Cyber Security outfits increasingly exposing their offerings as metered services.
+Cyber Security outfits increasingly exposing their offerings as metered services. These cloud service typically provide the back bone of the main product offerings but also provide ways for security vendors to sell into OEM and niche markets more easily. 
 
-Mean while the technology world is increasingly diverse with more and more niche systems, platforms and communities that need some kind of security. There is a long tail and growing of such small markets. These niche markets are two small for security providers to invest time developing an integration integration of there tech for. Often the community for the niche area will be aware of the need for security but either not provide at all  or provide only a low brow solution. Net net it does not make sense for security service providers to cater for this niche markets and it does not make sense for the niche community or provide to invest in more than one security solution if any. 
+Mean while the technology world is increasingly diverse with more and more niche systems, platforms and communities that need some kind of security. Each market often has its own nuanced plugin architecture that needs to be integrated with in order to offer up a vendors analysis service.  There is a long tail and growing of such small markets. These niche markets are just too small for security providers to invest time developing an integration integration of there tech for. Often the community for the niche area will be aware of the need for security but either not provide at all  or provide only a low brow solution. In summary, in this long tail it doesn't make sense for each security service providers to provide a custom plugin in and likewise the community or platform provided rarely offers integrations with more than one (typically low brow) security service if any. 
 
-So there is opportunity to make it very easy for people to bring the two together. 
+So there is opportunity to for a middle man to offer an a-la-carte menu of threat analysis services to this long tail of niche markets in a way that the neither the vendors nor the niche markets could do them selves. A brokerage service that provides integrations for niche platforms to access a menu of threat analysis service from top tier vendors.  
 
 ## How do security vendors benefit?
 Exposure of their services to new markets via easy to use integrations they probably would not have bothered with. 
