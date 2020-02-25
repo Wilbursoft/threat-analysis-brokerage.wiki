@@ -19,10 +19,11 @@ Mean while the technology world is increasingly diverse with more and more niche
 These niche areas typically have their own nuanced plugin architecture and an eco system of plugins that provide value add of some description. When they plugin connects to a wider service they are often called 'integrations'. More often than not some kind of security related value can be added to the platform by using the platforms plugin architecture. 
 
 ## The Problem
-These niche markets are just too small for security providers to invest time developing an integration integration of there tech for. 
-On the flip side, though the community for the niche area will be aware of the need for security but either do not provide it at all or only provide only a low brow de facto solution. So either there is no security or limited choice.
+These niche markets are just too small for security providers to invest time developing an integration integration to expose there services in. 
 
-In summary, in this long tail it doesn't make sense for each security service providers to provide a custom plugin in and likewise the community or platform provided rarely offers integrations with more than one (typically low brow) security service if any. 
+The community or platform provider for the niche area could make a plugin available for a specific vendor. But typically they don't for a variety of reason. The effort for a specific vendor does not seem worth it or appropriate. So they either do not provide one at all or only provide only a low brow de facto solution. So either there is no security or a single low brow best effort.
+
+In summary, in this long tail it doesn't make sense for either security service vendors or community or platform providers to create security service integrations so they don't.
 
 ## The Opportunity
 So there is opportunity to for a middle man to offer an a-la-carte menu of threat analysis services to this long tail of niche markets in a way that the neither the vendors nor the niche markets could do them selves. A brokerage service that provides integrations for niche platforms to access a menu of threat analysis service from top tier vendors.  
