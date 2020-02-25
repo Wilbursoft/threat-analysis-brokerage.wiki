@@ -10,16 +10,21 @@ To provide open sourced plugins for niche platforms giving them access to a choi
 # Rationale
 
 ## Security As A Service
-Cyber Security outfits increasingly exposing their offerings as metered services. These cloud service typically provide the back bone of the vendors main product offerings but also provide ways for security vendors to sell into OEM and niche markets more easily. 
+Cyber Security outfits increasingly exposing their offerings as metered services. These cloud services typically provide the back bone of the vendors main product offerings, show case they tech to the security community and  also provide ways for security vendors to sell into OEM and niche markets more easily. 
 
-## The Long Tail of Niche Eco Systems.
-Mean while the technology world is increasingly diverse with more and more niche systems, platforms and communities. Each of those is a potential for some kind of security offering if not least for peace of mind. There is a growing long tail such niche platforms. Mainstream vendors cannot taylo 
+## The Long Tail of Niche Platforms.
+Mean while the technology world is increasingly diverse with more and more niche systems, platforms and communities gain momentum. The industry swings from a few platforms for many to many for the few. Each of those is a potential for some kind of security offering if not least for peace of mind. There is a growing long tail such niche platforms. Mainstream vendors cannot keep up with this diversity and don't tailor services to them.
 
-## The Rise of The Plugin
-These niche areas typically have their own nuanced plugin architecture and an eco system of plugins that provide value add of some description. When they plugin connects to a wider service they are often called 'integrations'. More often than not some kind of security related value can be added to the platform in this way. 
+## The Rise of The Plugin Eco Systems
+These niche areas typically have their own nuanced plugin architecture and an eco system of plugins that provide value add of some description. When they plugin connects to a wider service they are often called 'integrations'. More often than not some kind of security related value can be added to the platform by using the platforms plugin architecture. 
 
-These niche markets are just too small for security providers to invest time developing an integration integration of there tech for. Often the community for the niche area will be aware of the need for security but either not provide at all  or provide only a low brow solution. In summary, in this long tail it doesn't make sense for each security service providers to provide a custom plugin in and likewise the community or platform provided rarely offers integrations with more than one (typically low brow) security service if any. 
+## The Problem
+These niche markets are just too small for security providers to invest time developing an integration integration of there tech for. 
+On the flip side, though the community for the niche area will be aware of the need for security but either do not provide it at all or only provide only a low brow de facto solution. So either there is no security or limited choice.
 
+In summary, in this long tail it doesn't make sense for each security service providers to provide a custom plugin in and likewise the community or platform provided rarely offers integrations with more than one (typically low brow) security service if any. 
+
+## The Opportunity
 So there is opportunity to for a middle man to offer an a-la-carte menu of threat analysis services to this long tail of niche markets in a way that the neither the vendors nor the niche markets could do them selves. A brokerage service that provides integrations for niche platforms to access a menu of threat analysis service from top tier vendors.  
 
 ## How do security vendors benefit?
