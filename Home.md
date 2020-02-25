@@ -33,11 +33,11 @@ Examples of niche platforms that would be candidates for an integration.
 
 # Typical User Stories
 
-## Platform Developer 
-Joe has a startup creating a new platform that shares user content, it needs some malware scanning capability users of his platform can install. He does not have time to look at all the options so creates an integration with TAB for now where his uses can choose what services they use. 
+## Joe Platform Developer 
+Joe is the technology lead in a startup creating a new platform that b2b customers deploy to allow there customers shares user content.  It needs some malware scanning capability users of his platform can install. He does not have time to look at all the options so creates an integration with TAB for now where his uses can choose what services they use. 
 
-## Forum Owner 
-Sally runs an underwater basket weaving company and runs a Slack forum for user to discuss her products and uses Basecamp for her internal team project manager and uses WordPress for her web site. 
+## Sally IT Admin For Small Business 
+Sally runs an underwater basket weaving company and runs a Slack forum for user to discuss her products and uses Basecamp for her internal team project manager and uses WordPress for her web site. Sally is smart and has TAB integration plugins installed for Basecamp, Word Press and Slack all using the same account. She can choose what service she uses for each and see activity in the central TAP console. She's also got here 5 employees to install the Chrome plugin on there PC's to scan documents. 
 
 # Monetisation 
 
