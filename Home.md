@@ -26,12 +26,22 @@ The community or platform provider for the niche area could make a plugin availa
 In summary, in this long tail it doesn't make sense for either security service vendors or community or platform providers to create single security service integrations so they don't. Vendors focus further up the tall neck where the pickings are rich. 
 
 ## The Opportunity
-So there is opportunity to for a middle man to offer an a-la-carte menu of threat analysis services to this long tail of niche markets in a way that the neither the vendors nor the niche markets could do them selves. A brokerage service that provides integrations for niche platforms to access a menu of threat analysis service from top tier vendors.  The value add of choice and flexibility across vendors at the cost of developing a single plugin makes it worth while.
+So there is opportunity to for a middle man to offer an a-la-carte menu of threat analysis services to this long tail of niche markets via custom built plugins in a way that the neither the vendors nor the niche markets could do them selves. This makes sense because the value add of choice and flexibility across vendors at the lower cost of developing a single plugin makes it worth while. In addition a core principle would to open source the plugin so the community is empowered to enhance it. 
 
-## How do security vendors benefit?
+So the model consists of three component: 
+
+1. A common console where users pick and choose the services from providers they want (cost vs efficacy) for each plugin, manage any plugin configuration and view value add reports. 
+
+2. A behind the scenes brokerage API that handles services requests from the customers plugin(s) and routes them to the configured services with metering etc. This component is invisible to the user.
+
+3. An easy to use plugin users deploy into there niche environment that uses the security services they have chosen to enable. The plugin conforms to the plugin architecture of the environment and provides security value add via the brokerage API.
+
+The first part, the console and API broker to the actual services is common to all niche areas where as a plugin would be developed for each niche area. A user with multiple plugins would manage both in the same console.
+
+## How do Security Vendors Benefit?
 The get exposure of their services to new niche markets via easy to use integrations they would otherwise not be able to reach.  
 
-## How do users in niche communities benefit?
+## How do Users in Niche Communities Benefit?
 They get access to industry's best threat analysis services packaged ready for their niche area.
 They are are able to quickly pick and choose and change between providers and services.  
 Common pay as you use billing between services
