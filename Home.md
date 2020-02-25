@@ -21,13 +21,15 @@ Once installed they are are able to quickly pick and choose between providers an
 Common billing between services
 Common dashboard across services and integrations
 
-# Niche Integrations 
+# Example Niche Integrations 
 
-* Forums such as Slack, Teams, 
+Examples of niche platforms that would be candidates for an integration. 
+
+* Forums such as Slack, Teams, Basecamp
 * Web Site Frameworks: WordPress, Django, Joomla,  
 * Browser Plugins: Chrome, FireFox
-* Desktop: AMSI, Chromebook
-* Open: ISS Server, Apache Server, Milter, 
+* Desktop: AMSI, Chromebook App, Window Context Menu
+* Server: ISS Server, Apache Server, Mail Milter, 
 
 # Typical User Stories
 
