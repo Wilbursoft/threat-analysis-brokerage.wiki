@@ -18,3 +18,13 @@ Exposure of their services to new markets via easy to use integrations they prob
 ## How do users in niche communities benefit?
 They get access to industry's best threat analysis services packaged ready for their niche area.
 Once installed they are are able to quickly pick and choose between providers and services.  
+Common billing between services
+Common dashboard across services and integrations
+
+
+# Monetisation 
+
+Metered billing pay as you go model 
+Itemized to individual service usage 
+Offer a selection of services for each integration including some level of free tier low brow all the way to premium services. 
+
