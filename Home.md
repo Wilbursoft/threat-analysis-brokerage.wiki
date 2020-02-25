@@ -1,9 +1,11 @@
 Welcome to the threat-analysis-brokerage (TAB) wiki!
 
 # Vision 
-To bring the choice of the industries best threat analysis services to all corners of the ever expanding technology world. 
-OR
-To provide niche tech communities and their platforms easy access to a no contract menu of tier I threat analysis services through open source plugins custom built for their platforms. 
+To bring a choice of the securities industries best threat protection services to niche platforms and markets via a common console. 
+***
+OR 
+***
+To provide open sourced plugins for niche platforms giving them access to a choice of pay per use industry threat protection services via a common brokerage console. 
 
 # Rationale
 Cyber Security outfits increasingly exposing their offerings as metered services. These cloud service typically provide the back bone of the main product offerings but also provide ways for security vendors to sell into OEM and niche markets more easily. 
@@ -13,12 +15,12 @@ Mean while the technology world is increasingly diverse with more and more niche
 So there is opportunity to for a middle man to offer an a-la-carte menu of threat analysis services to this long tail of niche markets in a way that the neither the vendors nor the niche markets could do them selves. A brokerage service that provides integrations for niche platforms to access a menu of threat analysis service from top tier vendors.  
 
 ## How do security vendors benefit?
-Exposure of their services to new markets via easy to use integrations they probably would not have bothered with. 
+The get exposure of their services to new niche markets via easy to use integrations they would otherwise not be able to reach.  
 
 ## How do users in niche communities benefit?
 They get access to industry's best threat analysis services packaged ready for their niche area.
-Once installed they are are able to quickly pick and choose between providers and services.  
-Common billing between services
+They are are able to quickly pick and choose and change between providers and services.  
+Common pay as you use billing between services
 Common dashboard across services and integrations
 
 # Example Niche Integrations 
@@ -26,7 +28,7 @@ Common dashboard across services and integrations
 Examples of niche platforms that would be candidates for an integration. 
 
 * Forums such as Slack, Teams, Basecamp
-* Web Site Frameworks: WordPress, Django, Joomla,  
+* Web Site Builders & Frameworks: WordPress, Django, Joomla,  Wix
 * Browser Plugins: Chrome, FireFox
 * Desktop: AMSI, Chromebook App, Window Context Menu
 * Server: ISS Server, Apache Server, Mail Milter, 
