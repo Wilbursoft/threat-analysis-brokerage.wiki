@@ -16,4 +16,5 @@ So there is opportunity to for a middle man to offer an a-la-carte menu of threa
 Exposure of their services to new markets via easy to use integrations they probably would not have bothered with. 
 
 ## How do users in niche communities benefit?
-They get access to industry's best threat analysis services packaged ready for there niche use case and are able to pick and choose between providers. 
+They get access to industry's best threat analysis services packaged ready for their niche area.
+Once installed they are are able to quickly pick and choose between providers and services.  
