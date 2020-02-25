@@ -10,10 +10,10 @@ To provide open sourced plugins for niche platforms giving them access to a choi
 # Rationale
 
 ## Security As A Service
-Cyber Security outfits increasingly exposing their offerings as metered services. These cloud services typically provide the back bone of the vendors main product offerings, show case they tech to the security community and  also provide ways for security vendors to sell into OEM and niche markets more easily. 
+Cyber Security outfits increasingly exposing their offerings as cloud services. These cloud services typically provide the back bone of the vendors main product offerings, show case they tech to the security community and ( with metering or quotas layer added ) also provide ways for security vendors to sell into OEM and niche markets more easily. 
 
 ## The Long Tail of Niche Platforms
-Mean while the technology world is increasingly diverse with more and more niche systems, platforms and communities gain momentum. The industry swings from a few platforms for many to many for the few. Each of those is a potential for some kind of security offering if not least for peace of mind. There is a growing long tail such niche platforms. Mainstream vendors cannot keep up with this diversity and don't tailor services to them.
+Mean while the technology world is increasingly diverse with more and more niche systems, platforms and communities gain momentum. The industry continues its march from a few platforms for many to many platforms for a few. Each of those platforms is a potential for some kind of security offering if not least for peace of mind. There is a growing long tail such niche platforms. Mainstream vendors cannot keep up with this diversity and don't tailor services to them.
 
 ## The Rise of The Plugin Eco Systems
 These niche areas typically have their own nuanced plugin architecture and an eco system of plugins that provide value add of some description. When they plugin connects to a wider service they are often called 'integrations'. More often than not some kind of security related value can be added to the platform by using the platforms plugin architecture. 
@@ -23,10 +23,10 @@ These niche markets are just too small for security providers to invest time dev
 
 The community or platform provider for the niche area could make a plugin available for a specific vendor. But typically they don't for a variety of reason. The effort for a specific vendor does not seem worth it or appropriate. So they either do not provide one at all or only provide only a low brow de facto solution. So either there is no security or a single low brow best effort.
 
-In summary, in this long tail it doesn't make sense for either security service vendors or community or platform providers to create security service integrations so they don't.
+In summary, in this long tail it doesn't make sense for either security service vendors or community or platform providers to create single security service integrations so they don't. Vendors focus further up the tall neck where the pickings are rich. 
 
 ## The Opportunity
-So there is opportunity to for a middle man to offer an a-la-carte menu of threat analysis services to this long tail of niche markets in a way that the neither the vendors nor the niche markets could do them selves. A brokerage service that provides integrations for niche platforms to access a menu of threat analysis service from top tier vendors.  
+So there is opportunity to for a middle man to offer an a-la-carte menu of threat analysis services to this long tail of niche markets in a way that the neither the vendors nor the niche markets could do them selves. A brokerage service that provides integrations for niche platforms to access a menu of threat analysis service from top tier vendors.  The value add of choice and flexibility across vendors at the cost of developing a single plugin makes it worth while.
 
 ## How do security vendors benefit?
 The get exposure of their services to new niche markets via easy to use integrations they would otherwise not be able to reach.  
