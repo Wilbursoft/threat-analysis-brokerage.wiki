@@ -31,13 +31,13 @@ Mean while the technology world is increasingly diverse with more and more niche
 These niche areas typically have their own nuanced plugin architecture and an eco system of plugins that provide value add of some description. When they plugin connects to a wider service they are often called 'integrations'. More often than not some kind of security related value can be added to the platform by using the platforms plugin architecture. 
 
 ## The Problem
-These niche markets are just too small for security providers to invest time developing an integration integration to expose there services in. 
+These niche markets are often to small and fluid for mainstream security providers to invest time developing an integration to expose there services in directly.
 
-A single security provide may not cover all the services and capabilities needed by a plugin for a particular market, in many cases a combination of services from across vendors may be the best fit.
+A single security provide may not cover all the services and capabilities needed by a plugin for a particular niche market, in many cases a combination of services from across vendors may be the best fit.
 
-The community or platform provider for the niche area could make a plugin available for a specific vendor. But typically they don't for a variety of reason. The effort for a specific vendor does not seem worth it or appropriate. So they either do not provide one at all or only provide only a low brow de facto solution. So either there is no security or a single low brow best effort.
+The community or platform provider for the niche area could make a plugin available for a specific vendor. But typically they don't for a variety of reason, perhaps (a) They don't want to be tied to a single vendor. (b) The effort for a specific vendor does not seem worth it or appropriate. So they either do not provide one at all or only provide only a low brow de facto solution. The result is as you go don the long tail there is either no security or a single low brow best effort.
 
-In summary, in this long tail it doesn't make sense for either security service vendors or community or platform providers to create single security service integrations so they don't. Vendors focus further up the tall neck where the pickings are rich. 
+In summary, as you go down the long tail it makes less for either security service vendors or community / niche platform providers to create single security service integrations so they don't. Vendors focus further up the tall neck where the pickings are rich and niche eco system offer a poor de-facto if anything. 
 
 ## The Opportunity
 So there is opportunity to for a middle man to offer an a-la-carte menu of threat analysis services to this long tail of niche markets via custom built plugins in a way that the neither the vendors nor the niche markets could do them selves. This makes sense because the value add of choice and flexibility across vendors at the lower cost of developing a single plugin makes it worth while. In addition a core principle would to open source the plugin so the community is empowered to enhance it. 
@@ -82,7 +82,7 @@ Sally runs an underwater basket weaving company. She runs a Slack forum for user
 # Monetisation 
 
 * Metered billing pay as you go model 
-* Itemized to individual service usage 
+* Itemised to individual service usage 
 * Offer a selection of services for each integration (price vs. privacy, efficacy and reporting)
 * Fail open - Degrade back to free tier or minimum when credits used up
 * Some level of communal hourly free tier for light usage 
