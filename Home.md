@@ -9,9 +9,10 @@ To provide open sourced plugins for niche platforms giving them access to a choi
 # Value Proposition
 
 A target user gains value in the following way:
-* In the context of a niche area (Web Site Builder, Browser Plugin, Forum Tool...) the user either feels the need for some level of value add security or sees availability.
+* In the context of a niche area (Web Site Builder, Browser Plugin, Forum Tool...) the user either feels the need for some level of value add security service or sees availability.
 * They go to plugins browser page for there niche area
-* They the download the plugin install it in the way typical for there niche platform and links into an account on the service console.
+* They the download the plugin install it in the way typical for there niche platform
+* An account is created for them in the service console.
 * The plugin uses security services applicable to the problem space to provide some security value add. 
 * Typically the plugin will default to the cheapest vendor / service in each applicable category.
 * User can view the activity of the plugin in the console account 
@@ -31,6 +32,8 @@ These niche areas typically have their own nuanced plugin architecture and an ec
 
 ## The Problem
 These niche markets are just too small for security providers to invest time developing an integration integration to expose there services in. 
+
+A single security provide may not cover all the services and capabilities needed by a plugin for a particular market, in many cases a combination of services from across vendors may be the best fit.
 
 The community or platform provider for the niche area could make a plugin available for a specific vendor. But typically they don't for a variety of reason. The effort for a specific vendor does not seem worth it or appropriate. So they either do not provide one at all or only provide only a low brow de facto solution. So either there is no security or a single low brow best effort.
 
