@@ -7,9 +7,15 @@ To bring a choice of the securities industries best threat protection services t
 ***
 To provide open sourced plugins for niche platforms giving them access to a choice of pay per use industry threat protection services via a common brokerage console. 
 # Value Proposition
-* In the context of a niche area (Web Site Builder, Browser Plugin, Forum Tool...) user either feels the need for some level of value add security. 
-* They go to plugins browser page for there niche.
-* They the plugin download install
+
+A target user gains value in the following way:
+* In the context of a niche area (Web Site Builder, Browser Plugin, Forum Tool...) the user either feels the need for some level of value add security or sees availability.
+* They go to plugins browser page for there niche area
+* They the download the plugin install it in the way typical for there niche platform and links into an account on the service console.
+* The plugin uses security services applicable to the problem space to provide some security value add. 
+* Typically the plugin will default to the cheapest vendor / service in each applicable category.
+* User can view the activity of the plugin in the console account 
+* User can make a-la-carte choices across providers for each of the services required by the plugin. 
 
 
 # Rationale
