@@ -10,10 +10,10 @@ To provide open sourced plugins for niche platforms giving them access to a choi
 
 A target user gains value in the following way:
 * In the context of a niche area (Web Site Builder, Browser Plugin, Forum Tool...) the user either feels the need for some level of value add security service or sees availability.
-* They go to plugins browser page for there niche area
-* They the download the plugin install it in the way typical for there niche platform
+* They go to plugins browser page for their niche area
+* They the download the plugin install it in the way typical for there niche platform.
 * An account is created for them in the service console.
-* The plugin uses security services applicable to the problem space to provide some security value add. 
+* The plugin uses security services applicable to the niche problem space to provide some security value add. 
 * Typically the plugin will default to the cheapest vendor / service in each applicable category.
 * User can view the activity of the plugin in the console account 
 * User can make a-la-carte choices across providers for each of the services required by the plugin. 
