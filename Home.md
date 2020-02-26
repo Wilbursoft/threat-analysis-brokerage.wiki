@@ -6,6 +6,11 @@ To make top tier security services available to niche use cases via a pay per us
 To bring a choice of the securities industries best threat protection services to niche platforms and markets via a common console. 
 ***
 To provide open sourced plugins for niche platforms giving them access to a choice of pay per use industry threat protection services via a common brokerage console. 
+# Value Proposition
+* In the context of a niche area (Web Site Builder, Browser Plugin, Forum Tool...) user either feels the need for some level of value add security. 
+* They go to plugins browser page for there niche.
+* They the plugin download install
+
 
 # Rationale
 
